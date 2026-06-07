@@ -1,0 +1,14 @@
+[project]
+name = "titanic-network-analysis"
+version = "0.1.0"
+description = "Projeto de análise de redes complexas utilizando Python e NetworkX para investigar a estrutura social e as relações entre personagens do filme Titanic (1997)."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.9",
+    "networkx>=3.6.1",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "python-louvain>=0.16",
+]
